@@ -1,6 +1,6 @@
 # TP4 — Bridges, VLAN et VRF
 
-[Sujet PDF](../../TP4_bridges_vlan.pdf) · [Grille PDF](../../supports/TP4_grille_preuves.pdf) · [Grille CSV](../../supports/TP4_grille_preuves.csv)
+[Sujet PDF](../../TP4_bridges_vlan.pdf) · [Grille PDF](../supports/TP4_grille_preuves.pdf) · [Grille CSV](../supports/TP4_grille_preuves.csv)
 
 Prérequis : VM Linux x86-64 dédiée, droits `sudo`, support VRF,
 `bash`, `ip`, `bridge`, `ping`, `sysctl` et `flock` installés.
