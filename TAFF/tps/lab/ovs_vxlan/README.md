@@ -836,7 +836,6 @@ rejouer les contrôles sans toucher au réseau :
 
 ```bash
 bash -n tps/lab/ovs_vxlan/check.sh
-python3 tps/lab/ovs_vxlan/test_check.py
 ```
 
 Ces tests simulent les réponses des outils pour le socle, les deux rôles, une
